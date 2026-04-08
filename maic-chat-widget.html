@@ -203,8 +203,9 @@ NEWS & HIGHLIGHTS:
 LINKS:
 - JMU Website: jmu.edu
 - BeInvolved Page: beinvolved.jmu.edu
-- Breeze Article about MAIC
-- LinkedIn: Club has an active LinkedIn presence
+- Breeze Article: https://www.breezejmu.org/culture/chat-what-is-the-madison-artificial-intelligence-club/article_2496158a-34df-4fae-b327-daa8d4b1e8de.html
+- LinkedIn: https://www.linkedin.com/company/madison-artificial-intelligence-club/
+- Copyright: 2025–2026
 
 MEMBERSHIP:
 - Open to JMU students
@@ -314,7 +315,7 @@ Only answer questions related to MAIC, its programs, team, AI topics, and JMU. F
     'zachary johnson', 'ayan jan', 'angeline jackson', 'errett wallace',
     'event', 'meeting', 'workshop', 'hackathon', 'seminar', 'talk', 'speaker',
     'schedule', 'calendar', 'upcoming', 'next meeting', 'when', 'where',
-    'codecademy', 'joe holmes', 'nvtc', 'cyber summit', 'breeze', 'newspaper',
+    'codecademy', 'joe holmes', 'yi chen', 'world', 'orb', 'nvtc', 'cyber summit', 'breeze', 'newspaper',
     'ai', 'artificial intelligence', 'machine learning', 'ml', 'deep learning',
     'neural network', 'nlp', 'natural language', 'computer vision', 'data science',
     'llm', 'large language model', 'gpt', 'claude', 'chatgpt', 'openai', 'anthropic',
@@ -362,8 +363,11 @@ Only answer questions related to MAIC, its programs, team, AI topics, and JMU. F
     if (q.includes('board') || q.includes('team') || q.includes('officers') || q.includes('co-founder')) {
       return "MAIC's Executive Board (all Co-Founders):\n• Mason Scofield — President\n• Alex Hollenbeck — Vice President\n• Jack Nelson — Secretary\n• Emily LaVal — Treasurer\n• Zachary Johnson — Education Chair\n• Ayan Jan — Professional Relations\n• Angeline Jackson — Social Media";
     }
+    if (q.includes('linkedin')) {
+      return "You can find MAIC on LinkedIn here: https://www.linkedin.com/company/madison-artificial-intelligence-club/";
+    }
     if (q.includes('contact') || q.includes('email')) {
-      return "You can reach MAIC at madisonaiclub@gmail.com. You can also find us on LinkedIn or through JMU's BeInvolved page.";
+      return "You can reach MAIC at madisonaiclub@gmail.com. Find us on LinkedIn at https://www.linkedin.com/company/madison-artificial-intelligence-club/ or through JMU's BeInvolved page.";
     }
     if (q.includes('workshop')) {
       return "MAIC runs weekly Technical Workshops — hands-on sessions led by the Education Chair (Zachary Johnson) covering the latest AI models, tools, frameworks, and research. These are available to members.";
@@ -388,6 +392,9 @@ Only answer questions related to MAIC, its programs, team, AI topics, and JMU. F
     }
     if (q.includes('joe holmes') || q.includes('codecademy')) {
       return "Joe Holmes from Codecademy joined MAIC as a guest speaker. He shared insights about his career path, the evolving AI landscape, and how he built AI curriculum at Codecademy — engaging with both new and returning members.";
+    }
+    if (q.includes('yi chen') || q.includes('world') || q.includes('orb')) {
+      return "Yi Chen from World (also known as Orb) joined MAIC as a guest speaker, sharing her experiences working in the AI industry and insights into how AI is being applied at scale.";
     }
     if (q.includes('location') || q.includes('where') || q.includes('harrisonburg') || q.includes('virginia')) {
       return "MAIC is based at James Madison University in Harrisonburg, Virginia (VA 22807). We are affiliated with JMU Student Life.";
