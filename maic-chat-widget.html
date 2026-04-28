@@ -339,7 +339,7 @@
       return "Ayan Jan is the Professional Relations & Co-Founder. She builds relationships with alumni and professionals to expand career opportunities for members.";
     }
     if (q.includes('social media') || q.includes('angeline')) {
-      return "Angeline Jackson is the Social Media & Co-Founder. She leads MAIC's digital presence, content strategy, and storytelling.";
+      return "Angeline Jackson is the Social Media & Co-Founder. She leads MAIC's digital presence, content strategy, and storytelling.\n• Instagram: https://www.instagram.com/madisonaiclub\n• LinkedIn: https://www.linkedin.com/company/madison-artificial-intelligence-club/posts/?feedView=all";
     }
     // "team" / "group" → club project teams, not the executive board
     if (q.includes('team') || q.includes('group') || q.includes('committee')) {
@@ -349,8 +349,14 @@
     if (q.includes('board') || q.includes('officers') || q.includes('co-founder') || q.includes('executive')) {
       return "MAIC's Executive Board (all Co-Founders):\n• Mason Scofield — President\n• Alex Hollenbeck — Vice President\n• Jack Nelson — Secretary\n• Emily LaVal — Treasurer\n• Zachary Johnson — Education Chair\n• Ayan Jan — Professional Relations\n• Angeline Jackson — Social Media";
     }
+    if (q.includes('linkedin')) {
+      return "Follow MAIC on LinkedIn: https://www.linkedin.com/company/madison-artificial-intelligence-club/posts/?feedView=all";
+    }
+    if (q.includes('instagram') || q.includes('ig') || q.includes('socials') || q.includes('follow')) {
+      return "Follow MAIC on Instagram: https://www.instagram.com/madisonaiclub\nAnd on LinkedIn: https://www.linkedin.com/company/madison-artificial-intelligence-club/posts/?feedView=all";
+    }
     if (q.includes('contact') || q.includes('email')) {
-      return "You can reach MAIC at madisonaiclub@gmail.com. You can also find us on LinkedIn or through JMU's BeInvolved page.";
+      return "You can reach MAIC at madisonaiclub@gmail.com.\n• Instagram: https://www.instagram.com/madisonaiclub\n• LinkedIn: https://www.linkedin.com/company/madison-artificial-intelligence-club/posts/?feedView=all\n• BeInvolved: beinvolved.jmu.edu";
     }
     if (q.includes('symposium') || q.includes('showcase') || q.includes('event')) {
       return "MAIC has a symposium on April 26 where members present their semester work to faculty, students, and employers — the club's flagship end-of-semester event. MAIC also hosts weekly Technical Workshops and a monthly Guest Speaker Series throughout the semester.";
@@ -371,13 +377,16 @@
       return "MAIC (Madison AI Club) is a student organization at James Madison University, established in 2025. We bring together JMU students, industry professionals, and researchers to explore, build, and apply AI — from weekly workshops to real-world projects. Mission: Learn. Inspire. Teach. All Things AI.";
     }
     if (q.includes('breeze') || q.includes('newspaper') || q.includes('featured') || q.includes('press')) {
-      return "MAIC was featured in The Breeze, JMU's student newspaper, in an article titled \"What is the Madison Artificial Intelligence Club?\" — covering our mission, events, and the vision behind the club's founding.";
+      return "MAIC was featured in The Breeze, JMU's student newspaper, in an article titled \"What is the Madison Artificial Intelligence Club?\" — covering our mission, events, and the vision behind the club's founding. Read it here: https://www.breezejmu.org/culture/chat-what-is-the-madison-artificial-intelligence-club/article_2496158a-34df-4fae-b327-daa8d4b1e8de.html";
     }
     if (q.includes('nvtc') || q.includes('cyber summit') || q.includes('conference')) {
       return "MAIC board members Ayan Jan, Mason Scofield, Errett Wallace, and John Nelson attended the NVTC 10th Annual Cyber Summit, gaining valuable insights into how AI, defense, and cybersecurity are evolving together.";
     }
     if (q.includes('joe holmes') || q.includes('codecademy')) {
       return "Joe Holmes from Codecademy joined MAIC as a guest speaker. He shared insights about his career path, the evolving AI landscape, and how he built AI curriculum at Codecademy.";
+    }
+    if (q.includes('yi chen') || q.includes('yi') && q.includes('chen') || q.includes('world') || q.includes('orb')) {
+      return "Yi Chen from World (also known as Orb) joined MAIC as a guest speaker, sharing her experiences working in the AI industry and insights into how AI is being applied at scale.";
     }
     if (q.includes('meeting') || q.includes('meet') || q.includes('when') || q.includes('schedule') || q.includes('time')) {
       return "MAIC typically meets bi-weekly on Tuesdays at 6:30 PM during the academic semester. Check announcements or JMU's BeInvolved page for exact upcoming meeting dates.";
